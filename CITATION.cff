@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the piece as below."
+title: "What Capital Leaves: code and data"
+type: software
+authors:
+  - family-names: Yaghoobian
+    given-names: Hamed
+date-released: 2026-10-28
+license: MIT
+url: "https://hamedyaghoobian.com/readings-otherwise/what-capital-leaves/"
+repository-code: "https://github.com/hamedyaghoobian/what-capital-leaves"
+preferred-citation:
+  type: art
+  title: "What Capital Leaves"
+  authors:
+    - family-names: Yaghoobian
+      given-names: Hamed
+  year: 2026
+  month: 10
+  collection-title: "Readings, Otherwise"
+  issue: "1"
+  medium: "Interactive work"
+  url: "https://hamedyaghoobian.com/readings-otherwise/what-capital-leaves/"
+  license: CC-BY-4.0

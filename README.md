@@ -54,3 +54,16 @@ python3 -m http.server 8765 --directory site
 The text is the Internet Archive's OCR of the [marxists.org](https://www.marxists.org/archive/marx/works/1867-c1/index.htm) edition of *Capital* (Moore & Aveling's translation of Volume I; Progress Publishers for II and III). The OCR made its own reading: some full stops are misread, some footnote brackets survive the cleaning, quotation marks are sometimes mis-paired, and numbers lose their separators on purpose. marxists.org publishes its archive under a [Creative Commons Attribution-ShareAlike 2.0](https://www.marxists.org/admin/legal/cc/by-sa.htm) licence; the derived chapter texts in `site/data/` come from those transcriptions and keep that attribution.
 
 Made in 2026 by [Hamed Yaghoobian](https://hamedyaghoobian.com/) with Claude.
+
+## Licence and how to cite
+
+- **Code**: MIT (`LICENSE`).
+- **The piece** (its words, drawings, data and design, as published at https://hamedyaghoobian.com/readings-otherwise/what-capital-leaves/): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it, change it, teach with it; say where it came from.
+- **What comes from elsewhere keeps its own terms:**
+  - The text of *Capital* is the Internet Archive's OCR of the marxists.org transcriptions, which marxists.org publishes under [CC BY-SA 2.0](https://www.marxists.org/admin/legal/cc/by-sa.htm); the chapter texts derived from them in `site/data/` keep that licence and attribution.
+
+To cite it:
+
+> Yaghoobian, Hamed. 2026. "What Capital Leaves." *Readings, Otherwise*, no. 1. Interactive work, 28 October 2026. https://hamedyaghoobian.com/readings-otherwise/what-capital-leaves/
+
+`CITATION.cff` has the same, and GitHub's "Cite this repository" reads it. It was made with Claude, a language model, as its colophon says.
