@@ -55,6 +55,10 @@ The text is the Internet Archive's OCR of the [marxists.org](https://www.marxist
 
 Made in 2026 by [Hamed Yaghoobian](https://hamedyaghoobian.com/) with Claude.
 
+## Notes on method
+
+`notes/figures.py` computes every number and figure on the piece's [notes on method](https://hamedyaghoobian.com/readings-otherwise/what-capital-leaves/notes/) page from the data in this repository, and writes `notes/stats.json` and `notes/figs.json` (`python3 -I notes/figures.py`; standard library only). The coverage check reads `raw/`, which is not committed; without it, that check is skipped.
+
 ## Licence and how to cite
 
 - **Code**: MIT (`LICENSE`).
